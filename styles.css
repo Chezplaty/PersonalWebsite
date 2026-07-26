@@ -20,12 +20,25 @@ body {
 }
 
 .navigator-card {
-    background-image: url('background-assets/navigator-background.svg');
-    background-repeat: no-repeat;
-    background-size: cover;
-    aspect-ratio: 970/580; /* always keep these dimensions */
+    position: relative;
+    height: 580px;
     width: 80%; /* 80% of homepage width */
     max-width: 970px;
     margin: 0 auto;
     margin-top: 10dvh; /* 10% of screen height away from the header */
+    
+    background-color: #FFFDF6;
+    background-size: 100% auto;
+    
+    border-color: #E4D9B8;
+    border-style: solid;
+    border-radius: 40px;
+    border-width: 5px;
+    
+}
+
+.navigator-heading {
+    position: absolute;
+    left: 1.5rem;
+    top: 0rem;
 }
