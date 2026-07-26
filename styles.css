@@ -22,6 +22,9 @@ body {
 }
 
 .navigator-card {
+    display: flex;
+    flex-direction: column; /*children stack vertically */
+
     position: relative;
     height: 580px;
     width: 80%; /* 80% of homepage width */
@@ -55,4 +58,18 @@ body {
     width: 100%;
     border-top: 5px solid #E4D9B8;
     margin-top: 60px;
+}
+
+.navigator-grid {
+    flex: 1; /* take up the remaining space left in parent */
+    display: grid;
+    height: 100%;
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
+    place-items: center; 
+
+}
+
+.nav-icon {
+    padding: 40px;
 }
