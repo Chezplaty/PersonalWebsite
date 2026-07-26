@@ -1,6 +1,7 @@
 /* default font size: 16 px */
 
 body {
+    position: relative;
     min-height: 100vh;
     background-color: #FFF8E7;
     background-image: url('background-assets/home-background.svg');
@@ -16,4 +17,15 @@ body {
     color: #26374A;
     padding: 2rem 2rem 0 2.5rem; /* top 2rem, right-2rem, bottom, left-2.5rem */
     margin: 0;
+}
+
+.navigator-card {
+    background-image: url('background-assets/navigator-background.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    aspect-ratio: 970/580; /* always keep these dimensions */
+    width: 80%; /* 80% of homepage width */
+    max-width: 970px;
+    margin: 0 auto;
+    margin-top: 10dvh; /* 10% of screen height away from the header */
 }
