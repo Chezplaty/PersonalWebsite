@@ -12,8 +12,10 @@ body {
 }
 
 .welcome-heading {
-    font-family: "Reenie Beanie", Helvetica, sans-serif;
-    font-size: clamp(2.2rem, 6vw, 5rem);
+    font-family: "Just Another Hand", Helvetica, sans-serif;
+    font-size: clamp(4rem, 6vw, 5rem);
+    font-weight: 200;
+    letter-spacing: 4px;
     color: #26374A;
     padding: 2rem 2rem 0 2.5rem; /* top 2rem, right-2rem, bottom, left-2.5rem */
     margin: 0;
@@ -39,6 +41,14 @@ body {
 .navigator-heading {
     position: absolute;
     left: 1.5rem;
+    margin-top: 20px;
+
+    font-family: "Just Another Hand", Helvetica, sans-serif;
+    font-size: 2rem;
+    font-weight: 200;
+    letter-spacing: 2px;
+    color: #26374A;
+
 }
 
 .decorative-line {
