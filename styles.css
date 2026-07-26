@@ -37,7 +37,7 @@ body {
     
     border-color: #E4D9B8;
     border-style: solid;
-    border-radius: 40px;
+    border-radius: 30px;
     border-width: 5px;
     
 }
@@ -64,18 +64,21 @@ body {
 .navigator-grid {
     flex: 1; /* take up the remaining space left in parent */
     display: grid;
-    height: 100%;
-    grid-template-rows: repeat(2, 1fr);
-    grid-template-columns: repeat(3, 1fr);
     place-items: center; 
+    height: 100%;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(2, 1fr);
 
+    grid-template-areas: "one one two two three three"
+                         ". four four five five .";
 }
 
 .nav-icon {
-    padding: 40px;
+    width: clamp(90px, 10vw, 140px);
+    aspect-ratio: 1; /* height moves with width 1:1 */
+
     border: none;
     background-color: transparent;
-
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -83,9 +86,27 @@ body {
 
 #about-me {
     background-image: url(assets/about-me-icon.svg);
+    grid-area: one;
+}
+
+#resume {
+    background-image: url(assets/resume-icon.svg);
+    grid-area: two;
+}
+
+#projects {
+    background-image: url(assets/projects-icon.svg);
+    grid-area: three;
 }
 
 #links {
     background-image: url(assets/links-icon.svg);
+    grid-area: four;
+}
+
+
+#favorites {
+    background-image: url(assets/favorites-icon.svg);
+    grid-area: five;
 }
 
