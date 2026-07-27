@@ -73,40 +73,70 @@ body {
                          ". four four five five .";
 }
 
-.nav-icon {
-    width: clamp(90px, 10vw, 140px);
-    aspect-ratio: 1; /* height moves with width 1:1 */
+.nav-item {
+    display: flex;
+    flex-direction: column; /* line up img and text */
+    align-items: center;
 
     border: none;
     background-color: transparent;
+}
+
+.nav-icon {
+    width: clamp(80px, 10vw, 140px);
+    aspect-ratio: 1; /*height moves with width 1:1 */
+
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
 }
 
+.nav-label {
+    font-family: "Just Another Hand", Helvetica, sans-serif;
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    color: #26374A;
+    letter-spacing: 2px;
+
+    margin-top: 5px;
+}
+
 #about-me {
-    background-image: url(assets/about-me-icon.svg);
     grid-area: one;
 }
 
+#about-me .nav-icon {
+    background-image: url(assets/about-me-icon.svg);
+}
+
 #resume {
-    background-image: url(assets/resume-icon.svg);
     grid-area: two;
 }
 
+#resume .nav-icon {
+    background-image: url(assets/resume-icon.svg);
+}
+
 #projects {
-    background-image: url(assets/projects-icon.svg);
     grid-area: three;
 }
 
+#projects .nav-icon {
+    background-image: url(assets/projects-icon.svg);
+}
+
 #links {
-    background-image: url(assets/links-icon.svg);
     grid-area: four;
 }
 
+#links .nav-icon {
+    background-image: url(assets/links-icon.svg);
+}
 
 #favorites {
-    background-image: url(assets/favorites-icon.svg);
     grid-area: five;
+}
+
+#favorites .nav-icon {
+    background-image: url(assets/favorites-icon.svg);
 }
 
