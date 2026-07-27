@@ -4,7 +4,7 @@ body {
     position: relative;
     min-height: 100vh;
     background-color: #FFF8E7;
-    background-image: url('../assets/home-background.svg');
+    background-image: url('assets/home-background.svg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -113,7 +113,7 @@ body {
 }
 
 #resume .nav-icon {
-    background-image: url('../assets/resume-icon.svg');
+    background-image: url('assets/resume-icon.svg');
 }
 
 #projects {
@@ -121,7 +121,7 @@ body {
 }
 
 #projects .nav-icon {
-    background-image: url('../assets/projects-icon.svg');
+    background-image: url('assets/projects-icon.svg');
 }
 
 #links {
@@ -129,7 +129,7 @@ body {
 }
 
 #links .nav-icon {
-    background-image: url('../assets/links-icon.svg');
+    background-image: url('assets/links-icon.svg');
 }
 
 #favorites {
@@ -137,6 +137,6 @@ body {
 }
 
 #favorites .nav-icon {
-    background-image: url('../assets/favorites-icon.svg');
+    background-image: url('assets/favorites-icon.svg');
 }
 
